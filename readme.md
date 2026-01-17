@@ -187,10 +187,10 @@ http://localhost:5000
 
 ## 11. Common Mistakes (IMPORTANT)
 
-❌ Forgetting `npm init -y`
-❌ Forgetting `"type": "module"`
-❌ Wrong MongoDB URI
-❌ Running npm outside backend folder
-❌ Not using `.env`
+- ❌ Forgetting `npm init -y`
+- ❌ Forgetting `"type": "module"`
+- ❌ Wrong MongoDB URI
+- ❌ Running npm outside backend folder
+- ❌ Not using `.env`
 
 ---
