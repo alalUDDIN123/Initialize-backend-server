@@ -1,0 +1,34 @@
+{
+  "name": "setup-backend-nodejs-express-server",
+  "version": "1.0.0",
+  "description": "complete-guide-for-setting-up-backend-server-with-nodejs-expressjs-and-connect-to-mongoDB",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alalUDDIN123/Initialize-backend-server.git"
+  },
+  "keywords": [
+    "backend",
+    "backend-server",
+    "nodejs-server",
+    "setting-up-server"
+  ],
+  "author": "Alal Uddin",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/alalUDDIN123/Initialize-backend-server/issues"
+  },
+  "homepage": "https://github.com/alalUDDIN123/Initialize-backend-server#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.1.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
